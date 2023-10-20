@@ -16,10 +16,23 @@ The file can have the following entries:
 | Entry | Required | Default Value | Description |
 | --- | --- | --- | --- |
 | name | True | - | The flavor's id. This id will be used in the recipe and translation names. |
-| color | False | 0 | The flavor's color. This will control how the flavor looks like in the cauldron and on the ice cream.
+| color | False | 0 | The flavor's color in a decimal format. This will control how the flavor looks like in the cauldron and on the ice cream.
 | patternId | False | 0 (Plain) | The pattern that this flavor's ice cream will follow. The following patterns are supported:<br>**0**: Plain<br>**1**: Spots |
 | patternColor | False | Same as 'color' | The pattern's color. Patterns can have different colors than their base color. The pattern color will have no effect if 'patternId' is 0. |
 | effectInstance | False | null | This entry controls the effect that the ice cream will grant the player. The entry contains the following entries: 'effect', 'duration', and 'amplifier'. |
 | effect | False | null | The effect that the ice cream will grant the player. This entry is placed inside the 'effectInstance' entry. |
 | duration | False | 900 (45 seconds) | The duration of the effect that the ice cream will grant the player. This entry is placed inside the 'effectInstance' entry. | 
 | amplifier | False | 0 | The level of the effect that the ice cream will grant the player. This entry is placed inside the 'effectInstance' entry. |
+
+Below is an example of the flavor file for the chocolate flavor:
+```
+{
+    "name": "chocolate",
+	"color": 13269596,
+	"effectInstance": {
+		"effect": "minecraft:speed",
+		"duration": 900,
+		"amplifier": 0
+	}
+}
+```
