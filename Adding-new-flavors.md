@@ -7,10 +7,7 @@ To create a new flavor, you need a datapack and a resource pack. Specifically, y
 * **[Resource Pack, Optional]** Lang file, for the flavor's name translation.
 
 ## The flavor file
-The flavor file is a json file, that will be placed in the following folder:
-```
-/data/<your ID>/flavors/<yourflavor>.json
-```
+The flavor file is a json file, that will be placed in the following folder `/data/<your ID>/flavors/<yourflavor>.json`
 
 The file can have the following entries:
 | Entry | Required | Default Value | Description |
@@ -37,7 +34,7 @@ Below is an example of the flavor file for the chocolate flavor:
 }
 ```
 
-# The recipe
+## The recipe
 For the syrups recipe, you need a normal recipe file, which creates the `gelato_galore:syrup` item.
 If the recipe's result is your flavor, you need to give it special NBT, like the following:
 ```
@@ -45,4 +42,12 @@ If the recipe's result is your flavor, you need to give it special NBT, like the
     "item": "gelato_galore:syrup",
     "nbt": "{Filling:\"gelato_galore:chocolate\"}"
   }
+```
+
+## The language file.
+The language entry for flavors uses the same format: `flavor.<the flavor's name>`. For example:
+```
+{
+    "flavor.chocolate": "Chocolate"
+}
 ```
