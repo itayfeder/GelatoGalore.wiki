@@ -1,0 +1,25 @@
+# How to add a new flavor
+Gelato Galore allows other mod-makers, datapack makers, server owners and modpack makers to add new ice cream flavors! This feature allows mod makers to add ice cream in flavors from their mod, or modpack and server owners to create fun compatibility between mods.
+
+To create a new flavor, you need a datapack and a resource pack. Specifically, you need the following files:
+* **[Datapack, Required]** Flavor file. This file creates the basic flavor, and controls its color and effects.
+* **[Datapack, Optional]** Recipe file, for the syrup's recipe.
+* **[Resource Pack, Optional]** Lang file, for the flavor's name translation.
+
+## The flavor file
+The flavor file is a json file, that will be placed in the following folder:
+```
+/data/<your ID>/flavors/<yourflavor>.json
+```
+
+The file can have the following entries:
+| Entry | Required | Default Value | Description |
+| --- | --- | --- | --- |
+| name | True | - | The flavor's id. This id will be used in the recipe and translation names. |
+| color | False | 0 | The flavor's color. This will control how the flavor looks like in the cauldron and on the ice cream.
+| patternId | False | 0 (Plain) | The pattern that this flavor's ice cream will follow. The following patterns are supported:<br>**0**: Plain<br>**1**: Spots |
+| patternColor | False | Same as 'color' | The pattern's color. Patterns can have different colors than their base color. The pattern color will have no effect if 'patternId' is 0. |
+| effectInstance | False | null | This entry controls the effect that the ice cream will grant the player. The entry contains the following entries: 'effect', 'duration', and 'amplifier'. |
+| effect | False | null | The effect that the ice cream will grant the player. This entry is placed inside the 'effectInstance' entry. |
+| duration | False | 900 (45 seconds) | The duration of the effect that the ice cream will grant the player. This entry is placed inside the 'effectInstance' entry. | 
+| amplifier | False | 0 | The level of the effect that the ice cream will grant the player. This entry is placed inside the 'effectInstance' entry. |
