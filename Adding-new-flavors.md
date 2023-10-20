@@ -39,3 +39,10 @@ Below is an example of the flavor file for the chocolate flavor:
 
 # The recipe
 For the syrups recipe, you need a normal recipe file, which creates the `gelato_galore:syrup` item.
+If the recipe's result is your flavor, you need to give it special NBT, like the following:
+```
+  "result": {
+    "item": "gelato_galore:syrup",
+    "nbt": "{Filling:\"gelato_galore:chocolate\"}"
+  }
+```
