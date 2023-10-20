@@ -28,11 +28,11 @@ Below is an example of the flavor file for the chocolate flavor:
 ```
 {
     "name": "chocolate",
-	"color": 13269596,
-	"effectInstance": {
-		"effect": "minecraft:speed",
-		"duration": 900,
-		"amplifier": 0
-	}
+    "color": 13269596,
+    "effectInstance": {
+	    "effect": "minecraft:speed",
+	    "duration": 900,
+	    "amplifier": 0
+    }
 }
 ```
