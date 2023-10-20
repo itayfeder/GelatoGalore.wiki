@@ -36,3 +36,6 @@ Below is an example of the flavor file for the chocolate flavor:
     }
 }
 ```
+
+# The recipe
+For the syrups recipe, you need a normal recipe file, which creates the `gelato_galore:syrup` item.
