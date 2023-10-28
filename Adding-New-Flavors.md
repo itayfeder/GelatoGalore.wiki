@@ -16,7 +16,7 @@ The file can have the following entries:
 | color | False | 0 | The flavor's color in a decimal format. This will control how the flavor looks like in the cauldron and on the ice cream.
 | patternId | False | 0 (Plain) | The pattern that this flavor's ice cream will follow. The following patterns are supported:<br>**0**: Plain<br>**1**: Spots |
 | patternColor | False | Same as 'color' | The pattern's color. Patterns can have different colors than their base color. The pattern color will have no effect if 'patternId' is 0. |
-| requiredMods (V1.1 forward) | False | An empty list | A list of mod IDs. The flavor will only load if one of the mods in this list is loaded.
+| requiredMods (V1.1 forward) | False | An empty list | A list of mod IDs. The flavor will only load if one of the mods in this list is loaded. By default, the flavor will load no matter the loaded mods. |
 | effectInstance | False | null | This entry controls the effect that the ice cream will grant the player. The entry contains the following entries: 'effect', 'duration', and 'amplifier'. |
 | effect | False | null | The effect that the ice cream will grant the player. This entry is placed inside the 'effectInstance' entry. |
 | duration | False | 900 (45 seconds) | The duration of the effect that the ice cream will grant the player. This entry is placed inside the 'effectInstance' entry. | 
