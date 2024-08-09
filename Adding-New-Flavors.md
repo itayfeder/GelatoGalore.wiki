@@ -7,7 +7,7 @@ To create a new flavor, you need a datapack and a resource pack. Specifically, y
 * **[Resource Pack, Optional]** Lang file, for the flavor's name translation.
 
 ## The flavor file
-The flavor file is a json file, that will be placed in the following folder `/data/<your ID>/flavors/<yourflavor>.json`
+The flavor file is a json file, that will be placed in the following folder `/data/<your ID>/gelato_galore/flavors/<yourflavor>.json`
 
 The file can have the following entries:
 | Entry | Required | Default Value | Description |
