@@ -50,5 +50,6 @@ The language entry for flavors uses the same format: `flavor.<the flavor's name>
 ```
 {
     "flavor.chocolate": "Chocolate"
+    "gelato_galore.ice_cream.chocolate": "Chocolate Ice Cream",
 }
 ```
